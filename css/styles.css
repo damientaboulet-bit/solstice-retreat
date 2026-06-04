@@ -1576,6 +1576,187 @@ a:hover { opacity: .65; }
 
 /* ---------- Helpers ---------- */
 
+/* ====================================================
+   MOBILE OVERRIDES — téléphone et petites tablettes
+   ==================================================== */
+
+@media (max-width: 700px) {
+  /* Échelle générale */
+  body { font-size: 17px; line-height: 1.55; }
+
+  /* Header logo plus petit */
+  .brand__logo { height: 38px; }
+  .site-header { padding: 12px 0; }
+  .site-header.is-scrolled { padding: 8px 0; }
+  .site-header.is-scrolled .brand__logo { height: 32px; }
+  .header-spacer { height: 64px; }
+  .burger { font-size: 26px; padding: 6px; }
+
+  /* Spacing global réduit */
+  .section { padding: var(--s-6) 0; }
+  .page-intro { padding: var(--s-5) 0 var(--s-5); }
+  .section__head { margin-bottom: var(--s-4); }
+  .header-spacer + main > section:first-child,
+  .header-spacer + main > .page-intro:first-of-type {
+    padding-top: var(--s-4);
+  }
+
+  /* Hero — réduction agressive */
+  .hero { padding: var(--s-4) 0 var(--s-6); }
+  .hero__grid { gap: var(--s-3); }
+  .hero__h1 { font-size: clamp(44px, 12vw, 64px); line-height: .92; }
+  .hero__sub { font-size: 20px; margin: var(--s-2) 0 var(--s-3); max-width: 100%; }
+  .hero__intro { font-size: 16px; margin-bottom: var(--s-3); max-width: 100%; }
+  .hero__ctas { gap: 10px; }
+  .hero__ctas .btn { width: 100%; justify-content: center; }
+  .hero__meta { margin-top: var(--s-4); grid-template-columns: 1fr 1fr; gap: var(--s-3); }
+  .hero__meta dd { font-size: 17px; }
+  .hero__visual { margin-top: var(--s-3); }
+  .hero__caption { right: -8px; bottom: -12px; padding: 10px 12px; font-size: 10px; max-width: 160px; }
+  .hero__caption strong { font-size: 18px; }
+
+  /* Page-intro */
+  .page-intro__h { font-size: clamp(40px, 11vw, 64px); line-height: .95; }
+  .page-intro__lede { font-size: 18px; }
+  .page-intro__meta { gap: var(--s-2); font-size: 12px; }
+
+  /* Section heads */
+  .h-large { font-size: clamp(32px, 9vw, 52px); }
+  .h-medium { font-size: clamp(24px, 7vw, 36px); }
+  .h-small { font-size: clamp(20px, 6vw, 28px); }
+
+  /* Manifest cards */
+  .manifest { gap: var(--s-3); }
+  .manifest__item { grid-template-columns: 60px 1fr; gap: var(--s-2); }
+  .manifest__item .num { font-size: 40px; }
+  .manifest__item h3 { font-size: 22px; margin-bottom: 10px; }
+  .manifest__item p { font-size: 16px; line-height: 1.5; }
+
+  /* Values */
+  .value { padding: var(--s-3); }
+  .value h3 { font-size: 24px; }
+  .value p { font-size: 16px; }
+
+  /* Vivre */
+  .vivre__item { padding: var(--s-3); }
+  .vivre__item h3 { font-size: 24px; }
+  .vivre__item p { font-size: 16px; }
+
+  /* Pull quote */
+  .pullquote { padding: var(--s-5) 0; }
+  .pullquote__text { font-size: clamp(22px, 6vw, 32px); line-height: 1.25; padding: 0 var(--s-2); }
+  .pullquote__text::before { left: -.2em; }
+  .pullquote__text::after { right: -.2em; }
+
+  /* Marquee */
+  .marquee { padding: 14px 0; }
+  .marquee__track { gap: 36px; padding-right: 36px; }
+  .marquee__track span { gap: 36px; font-size: 32px; }
+
+  /* Témoignages */
+  .testi__num { font-size: 44px; }
+  .testi__q { font-size: 16px; }
+  .testi-feature { padding: var(--s-4) 0; gap: var(--s-3); }
+  .testi-feature__num { font-size: clamp(60px, 16vw, 96px); }
+  .testi-feature__q { font-size: 17px; }
+
+  /* CTA banner */
+  .cta-banner { padding: var(--s-6) 0; }
+  .cta-banner__h { font-size: clamp(30px, 9vw, 48px); }
+  .cta-banner__sub { font-size: 17px; max-width: 100%; }
+  .cta-banner .btn { width: 100%; justify-content: center; }
+
+  /* Formats */
+  .format { padding: var(--s-4) 0; }
+  .format__num { font-size: 48px; }
+  .format__name { font-size: 28px; }
+  .format__sub { font-size: 16px; }
+  .format__body p { font-size: 16px; }
+  .format__body ul { font-size: 15px; }
+  .format__price { font-size: 32px; }
+  .format__price small { font-size: 12px; }
+  .format__side .btn { width: 100%; justify-content: center; }
+
+  /* Programme rail + days */
+  .programme { gap: var(--s-3); }
+  .programme__rail strong { font-size: 36px; margin: 12px 0 14px; }
+  .day { padding: var(--s-4) 0; }
+  .day__head { font-size: clamp(32px, 9vw, 44px); }
+  .day__head small { font-size: 12px; }
+  .day__title { font-size: 22px; }
+  .day__moments li { grid-template-columns: 82px 1fr; gap: 10px; font-size: 15px; }
+  .day__moments time { font-size: 12px; }
+
+  /* Fiche pratique */
+  .fiche__col h3 { font-size: 24px; }
+  .fiche__list li { font-size: 15px; gap: var(--s-2); }
+  .fiche__price { padding: var(--s-3); }
+  .fiche__price strong { font-size: clamp(36px, 11vw, 52px); }
+
+  /* Spread (destinations) */
+  .spread { padding: var(--s-5) 0; gap: var(--s-2); }
+  .spread__name { font-size: clamp(32px, 9vw, 48px); }
+  .spread__alt { font-size: 18px; }
+  .spread__text p { font-size: 15px; }
+  .spread__tags span { font-size: 11px; padding: 5px 10px; }
+
+  /* Story (à propos / retraite) */
+  .story { gap: var(--s-4); }
+  .story__cover { aspect-ratio: 16/10; }
+  .story__copy h2 { font-size: clamp(28px, 8vw, 40px); }
+  .story__copy p { font-size: 16px; line-height: 1.6; }
+  .story__copy p.first::first-letter { font-size: 4em; padding: 2px 10px 0 0; }
+  .pillar { grid-template-columns: 1fr; gap: 8px; padding: var(--s-2) 0; }
+  .pillar h3 { font-size: 22px; }
+  .pillar p { font-size: 16px; }
+
+  /* Team */
+  .team__name { font-size: 20px; }
+  .team__role { font-size: 12px; }
+  .team__bio { font-size: 15px; }
+
+  /* Stats */
+  .stat { padding: var(--s-4) var(--s-3); }
+  .stat strong { font-size: clamp(48px, 14vw, 80px); }
+
+  /* Contact */
+  .contact-info { padding: var(--s-3); }
+  .contact-info dd { font-size: 18px; }
+  .form input, .form select, .form textarea { font-size: 17px; padding: 12px 0; }
+  .form .actions .btn { width: 100%; justify-content: center; }
+
+  /* FAQ */
+  .faq__item { padding: var(--s-3); }
+  .faq__item h4 { font-size: 20px; }
+  .faq__item p { font-size: 15px; }
+
+  /* Footer */
+  .site-footer { padding: var(--s-5) 0 var(--s-3); }
+  .site-footer h4 { font-size: 18px; }
+  .site-footer p, .site-footer li { font-size: 15px; }
+  .site-footer__bottom { flex-direction: column; align-items: flex-start; gap: 8px; font-size: 12px; }
+
+  /* Buttons full-width par défaut sur mobile pour confort tactile */
+  .btn { padding: 16px 22px; font-size: 13px; }
+
+  /* Boucle au survol → désactivée sur tactile */
+  .brand:hover .brand__logo { animation: none; }
+
+  /* Cacher la side rail décorative */
+  .rail { display: none; }
+}
+
+/* Très petits écrans */
+@media (max-width: 380px) {
+  body { font-size: 16px; }
+  .wrap { padding: 0 18px; }
+  .hero__h1 { font-size: clamp(38px, 12vw, 52px); }
+  .page-intro__h { font-size: clamp(34px, 11vw, 52px); }
+  .h-large { font-size: clamp(28px, 9vw, 44px); }
+  .manifest__item { grid-template-columns: 50px 1fr; }
+  .manifest__item .num { font-size: 34px; }
+}
+
 .center { text-align: center; }
 .muted { color: var(--burgundy-mid); }
 .italic {  font-family: var(--serif); }
